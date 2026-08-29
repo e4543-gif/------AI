@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محاكي الميكرومتر — أداة قياس دقيقة | الحواري AI</title>
+<meta name="author" content="الحواري AI">
+<meta name="description" content="محاكي تفاعلي للميكرومتر بدقّة 0.01 مم — تطوير وإعداد: الحواري AI">
+<meta name="theme-color" content="#16202B">
+<meta property="og:title" content="محاكي الميكرومتر — الحواري AI">
+<meta property="og:description" content="محاكي تفاعلي للميكرومتر بدقّة 0.01 مم — تطوير وإعداد: الحواري AI">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+:root{
+  --paper:#E6EAEF; --paper-2:#F5F7FA; --ink:#16202B; --ink-soft:#4A5A6B;
+  --line:#C3CCD6; --teal:#0F6E78; --teal-d:#0A4F57; --amber:#E9930B;
+  --amber-soft:#FBE9C6; --red:#B93B31; --green:#1E7A4B;
+  --mono:"IBM Plex Mono","DejaVu Sans Mono",ui-monospace,Menlo,Consolas,monospace;
+  --ar:"Segoe UI","Noto Kufi Arabic","Dubai",Tahoma,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body,.app,.stage,.panel,.card,svg,svg *,button,label{
+  -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;
+  -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+input.ans{-webkit-user-select:text;-moz-user-select:text;user-select:text}
+svg{-webkit-user-drag:none}
+html,body{height:100%}
+body{
+  font-family:var(--ar);
+  background:
+    linear-gradient(0deg,rgba(255,255,255,.6),rgba(255,255,255,.6)),
+    repeating-linear-gradient(0deg,transparent 0 31px,#9FB0C0 31px 32px),
+    repeating-linear-gradient(90deg,transparent 0 31px,#9FB0C0 31px 32px),
+    var(--paper);
+  color:var(--ink); overflow:hidden;
+}
+.app{display:grid;grid-template-rows:auto minmax(0,1fr);height:100dvh}
+
+/* ---------- header ---------- */
+header{
+  display:flex;align-items:center;gap:10px;flex-wrap:nowrap;
+  padding:clamp(5px,1vh,10px) 16px;background:var(--ink);color:#EDF2F6;
+  border-bottom:3px solid var(--amber);
+}
+.brand{display:flex;align-items:baseline;gap:10px;margin-inline-end:auto;min-width:0}
+.brand h1{font-size:clamp(17px,2.4vh,25px);font-weight:700;white-space:nowrap}
+.brand span{font-family:var(--mono);font-size:12px;color:#93A6B6;letter-spacing:1px;white-space:nowrap}
+.tabs{display:flex;gap:5px;background:#24313F;padding:4px;border-radius:11px}
+.tab{font-family:var(--ar);font-size:clamp(13px,1.8vh,18px);font-weight:600;color:#B7C6D3;
+  background:none;border:0;padding:7px 16px;border-radius:8px;cursor:pointer;transition:.15s;white-space:nowrap}
+.tab:hover{color:#fff;background:#33465A}
+.tab.on{background:var(--amber);color:#241703}
+.iconbtn{background:#24313F;border:0;color:#CBD8E3;font-size:17px;width:clamp(32px,4.4vh,42px);
+  height:clamp(32px,4.4vh,42px);border-radius:10px;cursor:pointer;transition:.15s;display:grid;place-items:center}
+.iconbtn:hover{background:#33465A;color:#fff}
+.iconbtn.off{opacity:.4}
+
+/* ---------- layout ---------- */
+main{display:grid;grid-template-columns:minmax(238px,23%) minmax(0,1fr);gap:10px;padding:10px;min-height:0}
+.app.nopanel main{grid-template-columns:minmax(0,1fr)}
+.app.nopanel .panel{display:none}
+
+.stage{position:relative;display:flex;flex-direction:column;gap:9px;min-height:0;min-width:0}
+.card{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card.pad{padding:11px 13px}
+.svgbox{display:flex;min-height:0;min-width:0}
+.svgbox svg{width:100%;height:100%;display:block;touch-action:none}
+svg text{direction:ltr;unicode-bidi:isolate}
+.chip,.total,.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+#micro{cursor:ew-resize}
+
+.stageTop{flex:1 1 60%;min-height:0}
+.midrow{flex:1 1 40%;min-height:0;display:flex;gap:9px}
+.midrow .svgbox{flex:1 1 auto;min-width:0}
+.controls{flex:0 0 auto;width:clamp(170px,16vw,250px);display:flex;flex-direction:column;
+  gap:clamp(3px,.8vh,8px);padding:clamp(5px,1vh,10px) 8px;align-items:stretch;overflow:hidden}
+.knobwrap{flex:1 1 auto;min-height:38px;display:grid;place-items:center;touch-action:none;cursor:grab;overflow:hidden}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.cgrid .wide{grid-column:1/-1}
+.knobwrap:active{cursor:grabbing}
+.knobwrap svg{height:100%;width:auto;max-width:100%;aspect-ratio:1/1}
+
+.btn{font-family:var(--ar);font-size:clamp(12px,1.6vh,16px);font-weight:700;padding:clamp(5px,1vh,10px) 6px;
+  border-radius:10px;border:1px solid #7C8A99;background:linear-gradient(#fff,#DDE4EB);color:var(--ink);
+  cursor:pointer;transition:.12s;white-space:nowrap;line-height:1.25}
+.btn:hover{background:linear-gradient(#fff,#CBD5DE)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.primary{background:linear-gradient(#159AA8,var(--teal));border-color:var(--teal-d);color:#fff}
+.btn.warn{background:linear-gradient(#F6B33F,var(--amber));border-color:#B87508;color:#2A1B02}
+.btn.dark{background:linear-gradient(#3B4A5A,#24313F);border-color:#16202B;color:#fff}
+.btn.ghost{background:transparent;border-style:dashed;font-weight:600}
+.btnrow{display:flex;gap:6px}
+.btnrow>.btn{flex:1;min-width:0}
+
+/* ---------- readout ---------- */
+.readout{flex:0 0 auto;display:flex;align-items:center;gap:12px;padding:clamp(5px,1.1vh,11px) 16px;flex-wrap:wrap}
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:clamp(12px,1.7vh,17px);flex:1;min-width:0}
+.chip{font-family:var(--mono);font-size:clamp(14px,2.2vh,21px);font-weight:600;padding:4px 10px;
+  border-radius:8px;background:#fff;border:1px solid var(--line);white-space:nowrap}
+.chip.main{border-color:var(--teal);color:var(--teal);background:#E7F3F4}
+.chip.frac{border-color:var(--amber);color:#8A5602;background:var(--amber-soft)}
+.total{font-family:var(--mono);font-size:clamp(24px,4.4vh,42px);font-weight:700;background:#fff;
+  border:2px solid var(--ink);border-radius:11px;padding:2px 16px;min-width:190px;text-align:center;white-space:nowrap}
+.total.hidden-val{color:var(--line);letter-spacing:5px}
+.lbl{font-size:clamp(11px,1.4vh,14px);color:var(--ink-soft)}
+
+/* ---------- toast ---------- */
+.toast{position:absolute;top:8px;left:50%;transform:translateX(-50%) translateY(-14px);
+  max-width:min(760px,92%);padding:10px 18px;border-radius:12px;font-size:clamp(13px,1.8vh,17px);
+  line-height:1.65;z-index:20;box-shadow:0 8px 22px rgba(22,32,43,.22);opacity:0;pointer-events:none;
+  transition:opacity .18s,transform .18s;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.toast.ok{background:#E4F5EC;border:1px solid #7FC5A2;color:#12522F}
+.toast.no{background:#FBE9E7;border:1px solid #E4A79F;color:#7E2C24}
+.toast.tip{background:#FFF6E2;border:1px solid #E7C77F;color:#6E4A03}
+
+/* ---------- panel ---------- */
+.panel{display:flex;flex-direction:column;gap:9px;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-inline-end:5px}
+.panel>*{flex:0 0 auto}
+.panel::-webkit-scrollbar{width:9px}
+.panel::-webkit-scrollbar-thumb{background:#AEBAC6;border-radius:9px}
+.panel::-webkit-scrollbar-track{background:#DCE2E9;border-radius:9px}
+.panel h2{font-size:clamp(15px,2.2vh,20px);margin-bottom:5px}
+.panel p{font-size:clamp(12.5px,1.75vh,16px);line-height:1.8;color:#2B3A48}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:var(--teal);
+  display:flex;align-items:center;gap:7px;margin-bottom:6px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+.hl{background:var(--amber-soft);padding:0 5px;border-radius:4px;font-weight:700}
+.hl-t{background:#DCEEEF;padding:0 5px;border-radius:4px;font-weight:700;color:var(--teal-d)}
+.num{font-family:var(--mono);font-weight:600}
+
+.steps{list-style:none;display:flex;flex-direction:column;gap:7px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;background:#fff;
+  border:1px solid var(--line);border-radius:12px;padding:9px 11px;cursor:pointer;transition:.15s;
+  border-inline-start:5px solid #B9C3CE}
+.step:hover{border-inline-start-color:var(--teal)}
+.step.on{border-inline-start-color:var(--amber);box-shadow:0 3px 10px rgba(22,32,43,.1)}
+.step .k{font-family:var(--mono);font-size:19px;font-weight:700;color:#8A96A3}
+.step.on .k{color:var(--amber)}
+.step .t{font-size:clamp(13px,1.8vh,16.5px);font-weight:700;display:block;margin-bottom:2px}
+.step .d{font-size:clamp(11.5px,1.6vh,14.5px);color:var(--ink-soft);line-height:1.65}
+
+.mats{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:6px}
+.mat{text-align:start;font-family:var(--ar);font-size:clamp(11.5px,1.6vh,14.5px);font-weight:600;
+  padding:7px 8px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);
+  cursor:pointer;transition:.12s;display:flex;align-items:center;gap:7px;min-width:0}
+.mat:hover{border-color:var(--teal);background:#F0F8F8}
+.mat.on{background:var(--teal);border-color:var(--teal-d);color:#fff}
+.mat .sw{width:13px;height:13px;border-radius:3px;border:1px solid rgba(0,0,0,.3);flex:none}
+.mat b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.mat small{margin-inline-start:auto;font-family:var(--mono);opacity:.6;font-size:11px}
+
+.ansrow{display:flex;gap:7px;align-items:center}
+input.ans{flex:1;font-family:var(--mono);font-size:clamp(20px,3vh,28px);font-weight:700;text-align:center;
+  padding:7px;border:2px solid #7C8A99;border-radius:10px;background:#fff;color:var(--ink);min-width:0}
+input.ans:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 4px #0F6E7822}
+.unit{font-family:var(--mono);font-size:19px;color:var(--ink-soft)}
+.verdict{padding:10px 12px;border-radius:11px;font-size:clamp(12.5px,1.7vh,16px);line-height:1.75;display:none}
+.verdict.show{display:block}
+.verdict.ok{background:#E4F5EC;border:1px solid #9DD3B5;color:#12522F}
+.verdict.no{background:#FBE9E7;border:1px solid #E4A79F;color:#7E2C24}
+.verdict.tip{background:#FFF6E2;border:1px solid #EBCF93;color:#6E4A03}
+.score{display:flex;gap:6px}
+.sbox{flex:1;background:var(--ink);color:#fff;border-radius:10px;padding:6px 2px;text-align:center}
+.sbox b{display:block;font-family:var(--mono);font-size:clamp(16px,2.4vh,23px)}
+.sbox span{font-size:10.5px;color:#9DB0C0}
+.toggle{display:flex;align-items:center;gap:8px;font-size:clamp(12px,1.6vh,15px);cursor:pointer;padding:5px 2px;user-select:none}
+.toggle input{width:18px;height:18px;accent-color:var(--teal)}
+.divider{height:1px;background:var(--line);margin:2px 0}
+@media (max-width:860px){
+  main{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+  .panel{order:2;max-height:28vh}
+  .controls{width:150px;gap:4px;padding:6px}
+  .controls .btn{padding:4px 3px;font-size:12px;border-radius:8px}
+  .cgrid{gap:4px}
+}
+
+/* ==================================================================
+   هوية "الحواري AI" — الشريط العلوي والتذييل (إضافة غير مؤثّرة على التصميم الأصلي)
+   ================================================================== */
+:root{ --hw-logo:url("data:image/png;base64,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"); }
+
+.app{grid-template-rows:auto minmax(0,1fr) auto}
+
+.hw-mark{
+  background:var(--hw-logo) center/contain no-repeat;
+  flex:none;display:block;aspect-ratio:356/227;
+}
+
+/* --- الشريط العلوي --- */
+.brand{margin-inline-end:0}
+.hw-top{
+  display:flex;align-items:center;gap:8px;flex:none;text-decoration:none;
+  color:#EDF2F6;margin-inline-end:auto;padding:3px 10px 3px 5px;
+  border:1px solid #33465A;border-radius:12px;background:#1E2A36;
+  transition:.15s;cursor:pointer;
+}
+.hw-top:hover,.hw-top:focus-visible{background:#2C3B4B;border-color:var(--amber);outline:0}
+.hw-top .hw-mark{height:clamp(23px,3.2vh,31px)}
+.hw-top b{font-size:clamp(12px,1.7vh,15px);font-weight:700;white-space:nowrap}
+.hw-top b i{font-style:normal;color:var(--amber)}
+
+/* --- التذييل --- */
+.hw-foot{
+  display:flex;align-items:center;justify-content:center;
+  padding:5px 14px;background:var(--ink);border-top:3px solid var(--amber);
+}
+.hw-foot a{
+  display:flex;align-items:center;gap:10px;text-decoration:none;
+  color:#B9C8D5;padding:4px 12px;border-radius:11px;transition:.15s;cursor:pointer;
+}
+.hw-foot a:hover,.hw-foot a:focus-visible{background:#24313F;color:#fff;outline:0}
+.hw-foot .hw-mark{height:clamp(25px,3.4vh,33px)}
+.hw-foot span{font-size:clamp(11.5px,1.6vh,14.5px);font-weight:600;line-height:1.5}
+.hw-foot span b{color:#F0F5F9;font-weight:800}
+.hw-foot span b i{font-style:normal;color:var(--amber)}
+
+/* --- التجاوب مع الجوال --- */
+@media (max-width:900px){
+  header{flex-wrap:wrap;row-gap:5px;gap:8px;padding:5px 10px}
+  .brand{margin-inline-end:0}
+  .hw-top{margin-inline-end:auto;padding:2px 8px 2px 4px;gap:6px}
+  .hw-top .hw-mark{height:24px}
+  .tabs{order:5;flex-basis:100%;justify-content:center;padding:3px}
+  .tab{flex:1;text-align:center;padding:6px 8px}
+  .iconbtn{width:31px;height:31px;font-size:15px}
+  .hw-foot{padding:3px 10px;border-top-width:2px}
+  .hw-foot a{gap:8px;padding:2px 8px}
+  .hw-foot .hw-mark{height:20px}
+  .hw-foot span{font-size:11.5px}
+}
+@media (max-width:560px){
+  .brand span{display:none}
+  .brand h1{font-size:17px}
+  .hw-top b{display:none}
+  .hw-top{padding:2px 5px;gap:0}
+  .tab{font-size:13.5px}
+  .hw-foot .hw-mark{height:18px}
+  .hw-foot span{font-size:11px}
+}
+@media (max-width:400px){
+  .hw-foot span{font-size:10px}
+  .hw-foot a{gap:6px}
+}
+/* شبكة أمان: لا تسمح لأي عنصر بدفع الصفحة أفقيًا على الشاشات الصغيرة */
+@media (max-width:900px){
+  header{overflow-x:auto;scrollbar-width:none}
+  header::-webkit-scrollbar{display:none}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+
+  <header>
+    <div class="brand"><h1>الميكرومتر</h1><span>0.01 mm</span></div>
+    <a class="hw-top" href="https://verdant-travesseiro-9dcbd3.netlify.app/" target="_blank" rel="noopener noreferrer"
+       title="الحواري AI — تطوير وإعداد">
+      <span class="hw-mark" role="img" aria-label="شعار الحواري AI"></span>
+      <b>الحواري <i>AI</i></b>
+    </a>
+    <div class="tabs">
+      <button class="tab on" data-mode="learn">الشرح</button>
+      <button class="tab" data-mode="free">تجربة حرّة</button>
+      <button class="tab" data-mode="challenge">التحدّيات</button>
+    </div>
+    <button class="iconbtn" id="btnPanel" title="إخفاء/إظهار اللوحة الجانبية">◧</button>
+    <button class="iconbtn" id="btnLabels" title="إظهار/إخفاء التسميات">🏷️</button>
+    <button class="iconbtn" id="btnSound" title="الصوت">🔊</button>
+    <button class="iconbtn" id="btnFull" title="ملء الشاشة">⛶</button>
+  </header>
+
+  <main>
+    <aside class="panel" id="panel"></aside>
+
+    <section class="stage">
+      <div class="toast" id="toast"></div>
+
+      <div class="card svgbox stageTop"><svg id="micro" viewBox="0 0 1060 560" preserveAspectRatio="xMidYMid meet"></svg></div>
+
+      <div class="midrow">
+        <div class="card svgbox"><svg id="zoom" viewBox="0 0 620 300" preserveAspectRatio="xMidYMid meet"></svg></div>
+        <div class="card controls">
+          <div class="knobwrap" id="knob" title="اسحب لإدارة الأسطوانة المتحرّكة"><svg viewBox="0 0 200 200" id="knobSvg"></svg></div>
+          <div class="cgrid">
+            <button class="btn" id="stepOpen">فتح ◄</button>
+            <button class="btn" id="stepClose">► إغلاق</button>
+            <button class="btn dark wide" id="fast">تقريب سريع ⇥</button>
+            <button class="btn warn wide" id="ratchet">برغي الاحتكاك</button>
+            <button class="btn ghost wide" id="reset">تصفير</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card readout">
+        <div class="formula" id="formula"></div>
+        <div style="text-align:center">
+          <div class="lbl">القراءة</div>
+          <div class="total" id="total">0.00 mm</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="hw-foot">
+    <a href="https://verdant-travesseiro-9dcbd3.netlify.app/" target="_blank" rel="noopener noreferrer" title="زيارة موقع الحواري AI">
+      <span class="hw-mark" role="img" aria-label="شعار الحواري AI"></span>
+      <span>تطوير وإعداد — <b>الحواري <i>AI</i></b></span>
+    </a>
+  </footer>
+</div>
+
+<script>
+/* ==================================================================
+   المواد — لكل مادّة شكل حقيقي وارتفاع ظاهري بالملّيمتر
+   ================================================================== */
+const MAT = [
+  {n:"شعرة إنسان",      t:0.07, c:"#3B2A20", k:"hair",   hm:60},
+  {n:"ورقة دفتر",       t:0.10, c:"#F0EADA", k:"sheet",  hm:42},
+  {n:"صفيحة ألمنيوم",   t:0.24, c:"#C6CDD4", k:"foil",   hm:34},
+  {n:"سلك نحاسي",       t:0.32, c:"#C0703A", k:"wire",   hm:44},
+  {n:"خيط صوف",         t:0.55, c:"#B0426A", k:"yarn",   hm:40},
+  {n:"بطاقة بلاستيكية", t:0.76, c:"#2F7FB5", k:"card",   hm:24},
+  {n:"قطعة مطاط",       t:0.88, c:"#4A4A4A", k:"rubber", hm:16},
+  {n:"شريحة زجاجية",    t:1.04, c:"#BFE3E8", k:"glass",  hm:26},
+  {n:"سلك ألمنيوم",     t:1.29, c:"#9AA7B4", k:"wire",   hm:44},
+  {n:"عملة معدنية",     t:1.85, c:"#C9A227", k:"coin",   hm:21},
+  {n:"عصا خشبية",       t:2.00, c:"#C79A56", k:"stick",  hm:30},
+  {n:"قضيب معدني",      t:2.67, c:"#8E9AA6", k:"rod",    hm:40},
+  {n:"مسمار",           t:3.20, c:"#77818E", k:"nail",   hm:46},
+  {n:"زجاج نافذة",      t:4.06, c:"#A8D8DE", k:"glass",  hm:40},
+  {n:"قطعة خشب",        t:5.50, c:"#A9793E", k:"block",  hm:26},
+  {n:"كرة فولاذية",     t:6.35, c:"#8A95A2", k:"ball",   hm:0, iso:true},
+  {n:"قلم رصاص",        t:7.15, c:"#E0A828", k:"pencil", hm:46},
+  {n:"ممحاة",           t:9.40, c:"#D96E8A", k:"eraser", hm:22}
+];
+
+let state = {
+  mode:"learn", reading:0, obj:null,
+  showLabels:true, showValue:true, sound:true, helpMarks:false,
+  locked:false, gripped:false, ch:null, step:0,
+  score:{ok:0,all:0,streak:0,best:0}
+};
+
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const r2=v=>Math.round(v*100)/100;
+const f2=v=>v.toFixed(2);
+function shade(hex,p){
+  const n=parseInt(hex.slice(1),16);
+  const r=n>>16&255, g=n>>8&255, b=n&255;
+  const f=x=>Math.round(p>0? x+(255-x)*p : x*(1+p));
+  return "#"+[f(r),f(g),f(b)].map(v=>v.toString(16).padStart(2,"0")).join("");
+}
+
+/* ==================================================================
+   صوت
+   ================================================================== */
+let AC=null;
+function tone(f,d,v,type){
+  if(!state.sound) return;
+  try{
+    AC = AC || new (window.AudioContext||window.webkitAudioContext)();
+    const o=AC.createOscillator(), g=AC.createGain();
+    o.type=type||"square"; o.frequency.value=f; g.gain.value=v;
+    o.connect(g); g.connect(AC.destination); o.start();
+    g.gain.exponentialRampToValueAtTime(0.0001, AC.currentTime+d); o.stop(AC.currentTime+d);
+  }catch(e){}
+}
+const clickT=()=>tone(1500,.014,.022,"square");
+const slipT =()=>{tone(680,.05,.075,"square");setTimeout(()=>tone(680,.05,.055,"square"),85);setTimeout(()=>tone(680,.05,.04,"square"),170);};
+
+/* ==================================================================
+   حساب القراءة
+   ================================================================== */
+function parts(v){
+  const n=Math.round(v*100), frac=n%50;
+  return {main:(n-frac)/100, fracIdx:frac, frac:frac/100, total:n/100};
+}
+
+function setReading(v, src){
+  v = clamp(r2(v), 0, 25);
+  let blocked=false;
+  if(state.obj && v < state.obj.t-1e-9){ v=r2(state.obj.t); blocked=true; }
+  const changed = Math.abs(v-state.reading)>1e-9;
+  if(changed && src!=="fast") clickT();
+  state.reading=v;
+
+  if(blocked && src==="ratchet"){
+    if(!state.gripped){
+      state.gripped=true; slipT();
+      toast("طقطقة ✔ — انزلق برغي الاحتكاك، والفكّان يلامسان الجسم بالضغط الصحيح. اقرأ التدريجين الآن.","ok",5200);
+    }
+  }else if(blocked && (src==="thimble"||src==="fast")){
+    if(!state.gripped) toast("توقّف — الفكّان يلمسان الجسم. أكمل الإغلاق <b>ببرغي الاحتكاك</b> حتى لا تضغط على الجسم فتُخطئ القياس.","tip",4200);
+  }else if(!blocked){
+    state.gripped=false;
+  }
+  render();
+}
+
+let anim=null;
+function animateTo(target){
+  cancelAnimationFrame(anim);
+  const step=()=>{
+    const d=target-state.reading;
+    if(Math.abs(d)<0.02){ setReading(target,"fast"); return; }
+    setReading(state.reading+Math.sign(d)*Math.min(0.22,Math.abs(d)),"fast");
+    anim=requestAnimationFrame(step);
+  };
+  step();
+}
+
+/* ==================================================================
+   أشكال الأجسام
+   ================================================================== */
+let gid=0;
+function objSVG(m,x,w,cy,h){
+  const id="og"+(gid++), c=m.c;
+  const L=shade(c,.55), M=c, D=shade(c,-.42), DD=shade(c,-.62);
+  const w2=Math.max(w,0.8), y0=cy-h/2, y1=cy+h/2, cxm=x+w2/2;
+  const cyl=`<linearGradient id="${id}c" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="${shade(c,.1)}"/><stop offset=".26" stop-color="${L}"/>
+    <stop offset=".6" stop-color="${M}"/><stop offset="1" stop-color="${D}"/></linearGradient>`;
+  const flat=`<linearGradient id="${id}f" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="${L}"/><stop offset=".55" stop-color="${M}"/><stop offset="1" stop-color="${shade(c,-.22)}"/></linearGradient>`;
+  const rad=`<radialGradient id="${id}r" cx=".34" cy=".28" r=".82">
+    <stop offset="0" stop-color="${shade(c,.8)}"/><stop offset=".42" stop-color="${M}"/><stop offset="1" stop-color="${DD}"/></radialGradient>`;
+  const clip=`<clipPath id="${id}k"><rect x="${x}" y="${y0}" width="${w2}" height="${h}"/></clipPath>`;
+  let s=`<defs>${cyl}${flat}${rad}${clip}</defs>`;
+  const fine = w2>7, mid = w2>3;
+  const detail = h<=190;             // تفاصيل الأطراف تُرسم في المنظر العام فقط
+  const R=(fill,rx)=>`<rect x="${x}" y="${y0}" width="${w2}" height="${h}" rx="${rx||0}" fill="${fill}"/>`;
+  const sheen=(fx,op,wd)=>`<rect x="${x+w2*fx}" y="${y0}" width="${Math.max(w2*wd,.6)}" height="${h}" fill="#fff" opacity="${op}"/>`;
+
+  switch(m.k){
+    case "ball":{
+      const r=w2/2;
+      s+=`<circle cx="${cxm}" cy="${cy}" r="${r}" fill="url(#${id}r)"/>`;
+      s+=`<ellipse cx="${cxm-r*.3}" cy="${cy-r*.36}" rx="${r*.26}" ry="${r*.17}" fill="#fff" opacity=".75" transform="rotate(-25 ${cxm-r*.3} ${cy-r*.36})"/>`;
+      s+=`<circle cx="${cxm}" cy="${cy}" r="${r}" fill="none" stroke="${DD}" stroke-width="${Math.min(1.4,r*.1)}"/>`;
+      break;
+    }
+    case "hair":
+      s+=`<line x1="${cxm}" y1="${y0}" x2="${cxm}" y2="${y1}" stroke="${M}" stroke-width="${w2}" stroke-linecap="round"/>`;
+      if(mid) s+=`<line x1="${x+w2*.3}" y1="${y0+h*.05}" x2="${x+w2*.3}" y2="${y1-h*.05}" stroke="${L}" stroke-width="${w2*.22}" opacity=".8"/>`;
+      break;
+    case "sheet":
+      s+=`<path d="M ${x} ${y0+h*.05} Q ${cxm} ${y0-h*.03} ${x+w2} ${y0+h*.05} L ${x+w2} ${y1-h*.03} Q ${cxm} ${y1+h*.03} ${x} ${y1-h*.03} Z" fill="url(#${id}f)"/>`;
+      s+=`<line x1="${x+w2}" y1="${y0+h*.05}" x2="${x+w2}" y2="${y1-h*.03}" stroke="${shade(c,-.3)}" stroke-width="${Math.min(1,w2*.3)}"/>`;
+      break;
+    case "foil":
+      s+=R(`url(#${id}c)`,0);
+      if(mid) s+=`<g clip-path="url(#${id}k)" opacity=".65">
+        <path d="M ${x} ${y0+h*.2} l ${w2} ${h*.06} M ${x} ${y0+h*.55} l ${w2} ${-h*.05} M ${x} ${y0+h*.8} l ${w2} ${h*.04}"
+          stroke="#fff" stroke-width="${Math.max(w2*.14,1)}" fill="none"/></g>`;
+      break;
+    case "wire":
+      s+=R(`url(#${id}c)`,Math.min(w2/2,9));
+      if(mid) s+=sheen(.24,.35,.14);
+      break;
+    case "yarn":
+      s+=R(`url(#${id}f)`,Math.min(w2/2,6));
+      if(mid){ let t=""; for(let yy=y0;yy<y1;yy+=Math.max(w2*1.5,7)) t+=`<line x1="${x-2}" y1="${yy}" x2="${x+w2+2}" y2="${yy+w2*1.1}" stroke="${D}" stroke-width="${Math.max(w2*.18,1)}"/>`;
+        s+=`<g clip-path="url(#${id}k)" opacity=".8">${t}</g>`; }
+      break;
+    case "card":
+      s+=R(`url(#${id}f)`,Math.min(w2/2,3));
+      if(mid){ s+=sheen(.18,.4,.1); s+=sheen(.62,.18,.08); }
+      break;
+    case "rubber":
+      s+=R(`url(#${id}f)`,Math.min(w2/2,5));
+      if(mid) s+=`<rect x="${x}" y="${y0}" width="${w2}" height="${h*.18}" fill="#fff" opacity=".12"/>`;
+      break;
+    case "glass":
+      s+=`<rect x="${x}" y="${y0}" width="${w2}" height="${h}" fill="${M}" opacity=".45"/>`;
+      s+=`<rect x="${x}" y="${y0}" width="${w2}" height="${h}" fill="none" stroke="${shade(c,-.35)}" stroke-width="${Math.min(1.2,w2*.25)}" opacity=".8"/>`;
+      if(mid){ s+=`<g clip-path="url(#${id}k)"><path d="M ${x-4} ${y0+h*.62} L ${x+w2+4} ${y0+h*.3}" stroke="#fff" stroke-width="${Math.max(w2*.3,2)}" opacity=".55"/>
+        <path d="M ${x-4} ${y0+h*.88} L ${x+w2+4} ${y0+h*.6}" stroke="#fff" stroke-width="${Math.max(w2*.15,1)}" opacity=".4"/></g>`; }
+      break;
+    case "coin":{
+      s+=`<ellipse cx="${cxm}" cy="${cy}" rx="${w2/2}" ry="${h/2}" fill="url(#${id}c)"/>`;
+      if(fine){ let t=""; for(let yy=y0+6;yy<y1-6;yy+=7) t+=`<line x1="${x}" y1="${yy}" x2="${x+w2}" y2="${yy}" stroke="${D}" stroke-width="1" opacity=".55"/>`;
+        s+=`<g clip-path="url(#${id}k)">${t}</g>`; }
+      s+=`<ellipse cx="${cxm}" cy="${cy}" rx="${w2/2}" ry="${h/2}" fill="none" stroke="${DD}" stroke-width="${Math.min(1.4,w2*.2)}"/>`;
+      break;
+    }
+    case "stick":
+      s+=R(`url(#${id}c)`,Math.min(w2/2,10));
+      if(fine) s+=`<g clip-path="url(#${id}k)" opacity=".5">
+        <path d="M ${x+w2*.3} ${y0} q ${w2*.25} ${h*.3} 0 ${h*.6} q ${-w2*.2} ${h*.25} 0 ${h*.4}" stroke="${D}" fill="none" stroke-width="1.4"/>
+        <path d="M ${x+w2*.68} ${y0} q ${-w2*.2} ${h*.35} 0 ${h*.7}" stroke="${D}" fill="none" stroke-width="1.1"/></g>`;
+      break;
+    case "rod":
+      s+=R(`url(#${id}c)`,0);
+      if(detail){
+        s+=`<ellipse cx="${cxm}" cy="${y0}" rx="${w2/2}" ry="${Math.min(w2*.32,7)}" fill="${L}" stroke="${D}" stroke-width=".8"/>`;
+        s+=`<ellipse cx="${cxm}" cy="${y1}" rx="${w2/2}" ry="${Math.min(w2*.32,7)}" fill="${D}"/>`;
+      }
+      if(mid) s+=sheen(.22,.35,.12);
+      break;
+    case "nail":
+      s+=R(`url(#${id}c)`,0);
+      if(mid) s+=sheen(.24,.3,.12);
+      if(detail){
+        s+=`<ellipse cx="${cxm}" cy="${y0+6}" rx="${w2*1.5}" ry="${Math.min(w2*.5,7)}" fill="${L}" stroke="${D}" stroke-width="1"/>`;
+        s+=`<path d="M ${x} ${y1-w2*2.2} L ${cxm} ${y1} L ${x+w2} ${y1-w2*2.2} Z" fill="${D}"/>`;
+      }
+      break;
+    case "block":
+      s+=R(`url(#${id}f)`,2);
+      if(fine) s+=`<g clip-path="url(#${id}k)" opacity=".45">
+        <path d="M ${x} ${y0+h*.25} q ${w2*.5} ${h*.08} ${w2} 0" stroke="${D}" fill="none" stroke-width="1.6"/>
+        <path d="M ${x} ${y0+h*.55} q ${w2*.5} ${-h*.07} ${w2} 0" stroke="${D}" fill="none" stroke-width="1.3"/>
+        <path d="M ${x} ${y0+h*.8} q ${w2*.5} ${h*.06} ${w2} 0" stroke="${D}" fill="none" stroke-width="1.5"/></g>`;
+      s+=`<rect x="${x}" y="${y0}" width="${w2}" height="${h}" fill="none" stroke="${D}" stroke-width=".9" opacity=".7"/>`;
+      break;
+    case "pencil":{
+      const tip = detail ? h*.14 : 0;
+      s+=`<rect x="${x}" y="${y0}" width="${w2}" height="${h-tip}" fill="url(#${id}c)"/>`;
+      if(fine){ s+=`<g opacity=".45"><line x1="${x+w2*.33}" y1="${y0}" x2="${x+w2*.33}" y2="${y1-tip}" stroke="${D}" stroke-width="1.2"/>
+        <line x1="${x+w2*.66}" y1="${y0}" x2="${x+w2*.66}" y2="${y1-tip}" stroke="${D}" stroke-width="1.2"/></g>`;
+        s+=`<rect x="${x}" y="${y0}" width="${w2}" height="${Math.min(h*.09,14)}" fill="#C2452E"/>`; }
+      if(detail){
+        s+=`<path d="M ${x} ${y1-tip} L ${cxm} ${y1} L ${x+w2} ${y1-tip} Z" fill="#E8D9B8"/>`;
+        s+=`<path d="M ${cxm-w2*.16} ${y1-tip*.36} L ${cxm} ${y1} L ${cxm+w2*.16} ${y1-tip*.36} Z" fill="#2B2B2B"/>`;
+      }
+      break;
+    }
+    case "eraser":
+      s+=R(`url(#${id}f)`,Math.min(w2/2,7));
+      if(fine){ s+=`<rect x="${x}" y="${y1-h*.22}" width="${w2}" height="${h*.22}" fill="${D}" opacity=".35"/>`;
+        s+=sheen(.16,.25,.1); }
+      break;
+    default: s+=R(`url(#${id}f)`,1);
+  }
+  return s;
+}
+
+/* ==================================================================
+   الميكرومتر
+   ================================================================== */
+const G=8, ANVIL=252, M0=492, SLEEVE_R=800, AXIS=190;
+
+function defsBlock(){
+  return `<defs>
+    <linearGradient id="steelV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBFDFF"/><stop offset=".22" stop-color="#DCE3EA"/>
+      <stop offset=".52" stop-color="#A9B5C1"/><stop offset=".8" stop-color="#78848F"/><stop offset="1" stop-color="#5A6672"/></linearGradient>
+    <linearGradient id="steelD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D5DCE3"/><stop offset=".45" stop-color="#8E9AA6"/><stop offset="1" stop-color="#4C5763"/></linearGradient>
+    <linearGradient id="frameG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D2DA"/><stop offset=".5" stop-color="#8B98A5"/><stop offset="1" stop-color="#525E6A"/></linearGradient>
+    <linearGradient id="loupeG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3E9EF"/></linearGradient>
+    <pattern id="knurl" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <rect width="8" height="8" fill="none"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-opacity=".2" stroke-width="2.4"/></pattern>
+    <filter id="sh" x="-20%" y="-40%" width="140%" height="200%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#16202B" flood-opacity=".22"/></filter>
+  </defs>`;
+}
+
+function lead(x1,y1,x2,y2,txt,up){
+  if(!state.showLabels) return "";
+  return `<g><path d="M ${x1} ${y1} L ${x2} ${y2}" fill="none" stroke="#16202B" stroke-width="1.5"/>
+  <circle cx="${x1}" cy="${y1}" r="4" fill="#16202B"/>
+  <text x="${x2}" y="${y2+(up?-9:20)}" text-anchor="middle"
+    style="direction:rtl;font-family:var(--ar);font-size:18px;font-weight:700;fill:#16202B">${txt}</text></g>`;
+}
+
+/* --- عدسة الفكّين: منظر مكبّر حقيقي المقياس --- */
+function loupe(cx,cy,R){
+  const rd=state.reading, o=state.obj, t=o?o.t:0;
+  const Wmm=Math.max(rd,t,0.12)*2.6;
+  const sc=(R*1.9)/Wmm;
+  const gapPx=rd*sc, objPx=t*sc, ax=cx-gapPx/2, sx=ax+gapPx;
+  const grip = o && Math.abs(rd-t)<0.005;
+  let s=`<g>
+    <circle cx="${cx}" cy="${cy}" r="${R}" fill="url(#loupeG)"/>
+    <clipPath id="lpc"><circle cx="${cx}" cy="${cy}" r="${R}"/></clipPath>
+    <g clip-path="url(#lpc)">
+      <rect x="${cx-R}" y="${cy-R}" width="${2*R}" height="${2*R}" fill="#EDF1F5"/>
+      <rect x="${cx-R-10}" y="${cy-R-10}" width="${ax-(cx-R-10)}" height="${2*R+20}" fill="url(#steelV)"/>
+      <rect x="${ax-7}" y="${cy-R-10}" width="7" height="${2*R+20}" fill="#B0483A"/>
+      <rect x="${sx}" y="${cy-R-10}" width="${cx+R+10-sx}" height="${2*R+20}" fill="url(#steelV)"/>
+      <rect x="${sx}" y="${cy-R-10}" width="7" height="${2*R+20}" fill="#B0483A"/>`;
+  if(o){
+    const h = o.iso ? objPx : clamp(o.hm*sc, objPx*1.15, R*2.4);
+    s+=objSVG(o, ax, objPx, cy, h);
+    if(grip) s+=`<rect x="${ax-9}" y="${cy-R}" width="${objPx+18}" height="${2*R}" fill="#1E7A4B" opacity=".1"/>`;
+  }
+  // سهم قياس الفتحة
+  if(state.showValue){
+    const yy=cy+R*0.66;
+    s+=`<g stroke="#0F6E78" stroke-width="2" fill="none">
+      <line x1="${ax}" y1="${yy}" x2="${sx}" y2="${yy}"/>
+      <line x1="${ax}" y1="${yy-7}" x2="${ax}" y2="${yy+7}"/>
+      <line x1="${sx}" y1="${yy-7}" x2="${sx}" y2="${yy+7}"/></g>
+    <rect x="${cx-52}" y="${yy+8}" width="104" height="25" rx="7" fill="#FFFFFF" opacity=".9"/>
+    <text x="${cx}" y="${yy+26}" text-anchor="middle" style="font-family:var(--mono);font-size:17px;font-weight:700;fill:#0F6E78">${f2(rd)} mm</text>`;
+  }
+  s+=`</g>
+    <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#4E5C6B" stroke-width="7"/>
+    <circle cx="${cx}" cy="${cy}" r="${R-4}" fill="none" stroke="#DDE4EA" stroke-width="2"/>`;
+  if(state.showLabels)
+    s+=`<text x="${cx}" y="${cy+R+26}" text-anchor="middle" style="direction:rtl;font-family:var(--ar);font-size:17px;font-weight:700;fill:#0F6E78">🔍 منظر مكبّر للفكّين${o?" — "+o.n:""}</text>`;
+  return s;
+}
+
+function drawMicro(){
+  const rd=state.reading, gap=rd*G;
+  const face=ANVIL+gap, edge=M0+gap, TW=250;
+  const o=state.obj, objW=o?o.t*G:0;
+  let s=defsBlock();
+
+  // الإطار
+  s+=`<path d="M 253,200 L 253,300 Q 253,376 360,376 L 440,376 Q 540,376 540,300 L 540,214"
+      fill="none" stroke="url(#frameG)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" filter="url(#sh)"/>`;
+  s+=`<text x="400" y="358" text-anchor="middle" style="font-family:var(--mono);font-size:15px;fill:#EEF3F7;letter-spacing:3px">0–25 mm</text>`;
+
+  // العمود المتحرك + السندان
+  s+=`<rect x="${face}" y="${AXIS-9}" width="${Math.max(452-face,6)}" height="18" fill="url(#steelD)" stroke="#3E4954" stroke-width="1"/>`;
+  s+=`<rect x="206" y="${AXIS-28}" width="46" height="56" rx="5" fill="url(#steelV)" stroke="#3E4954" stroke-width="1.4"/>`;
+  s+=`<rect x="245" y="${AXIS-28}" width="7" height="56" fill="#B0483A"/>`;
+  s+=`<rect x="${face}" y="${AXIS-22}" width="7" height="44" fill="#B0483A"/>`;
+
+  // الجسم بمقياسه الحقيقي
+  if(o){
+    const h = o.iso ? objW : clamp(o.hm*G, objW*1.15, 132);
+    s+=objSVG(o, ANVIL, objW, AXIS, h);
+    if(objW<3){
+      const ty=AXIS-h/2-6;
+      s+=`<path d="M ${ANVIL+objW/2} ${ty} L ${ANVIL+46} ${ty-26}" stroke="#B93B31" stroke-width="1.8" fill="none"/>`;
+      s+=`<circle cx="${ANVIL+objW/2}" cy="${ty}" r="3.5" fill="#B93B31"/>`;
+      s+=`<text x="${ANVIL+104}" y="${ty-22}" text-anchor="middle" style="direction:rtl;font-family:var(--ar);font-size:15px;font-weight:700;fill:#B93B31">${o.n} — رفيع جدًّا، انظر العدسة</text>`;
+    }
+  }
+
+  // حلقة التثبيت + الأسطوانة الثابتة
+  s+=`<rect x="452" y="${AXIS-34}" width="30" height="68" rx="6" fill="url(#steelV)" stroke="#3E4954"/>`;
+  s+=`<rect x="452" y="${AXIS-34}" width="30" height="68" rx="6" fill="url(#knurl)"/>`;
+  s+=`<rect x="480" y="${AXIS-30}" width="${SLEEVE_R-480}" height="60" rx="8" fill="url(#steelV)" stroke="#3E4954"/>`;
+  s+=`<line x1="486" y1="${AXIS}" x2="${Math.min(edge,SLEEVE_R-4)}" y2="${AXIS}" stroke="#1B2530" stroke-width="2.4"/>`;
+  for(let m=0;m<=25;m++){
+    const x=M0+m*G;
+    if(x>edge+1||x>SLEEVE_R-6) break;
+    s+=`<line x1="${x}" y1="${AXIS}" x2="${x}" y2="${AXIS-(m%5===0?18:12)}" stroke="#1B2530" stroke-width="${m%5===0?2.2:1.3}"/>`;
+    if(m%5===0) s+=`<text x="${x}" y="${AXIS-22}" text-anchor="middle" style="font-family:var(--mono);font-size:12px;fill:#1B2530">${m}</text>`;
+    const xh=x+G/2;
+    if(xh<=edge+1&&xh<SLEEVE_R-6) s+=`<line x1="${xh}" y1="${AXIS}" x2="${xh}" y2="${AXIS+12}" stroke="#1B2530" stroke-width="1.3"/>`;
+  }
+
+  // الأسطوانة المتحركة
+  s+=`<g filter="url(#sh)">
+    <path d="M ${edge} ${AXIS-24} L ${edge+16} ${AXIS-40} L ${edge+TW} ${AXIS-40} L ${edge+TW} ${AXIS+40} L ${edge+16} ${AXIS+40} L ${edge} ${AXIS+24} Z"
+      fill="url(#steelV)" stroke="#3E4954" stroke-width="1.4"/>
+    <rect x="${edge+100}" y="${AXIS-40}" width="${TW-100}" height="80" fill="url(#knurl)"/></g>`;
+  const p=parts(rd);
+  for(let d=-6;d<=6;d++){
+    const n=((p.fracIdx+d)%50+50)%50, a=d*7.2*Math.PI/180, y=AXIS-40*Math.sin(a), big=n%5===0, al=d===0;
+    s+=`<line x1="${edge+20}" y1="${y}" x2="${edge+(big?46:36)}" y2="${y}" stroke="${al?'#E9930B':'#1B2530'}" stroke-width="${al?2.6:1.2}"/>`;
+    if(big) s+=`<text x="${edge+52}" y="${y+5}" style="font-family:var(--mono);font-size:12px;fill:#1B2530">${n}</text>`;
+  }
+  // برغي الاحتكاك
+  s+=`<rect x="${edge+TW}" y="${AXIS-22}" width="20" height="44" fill="url(#steelD)" stroke="#3E4954"/>`;
+  s+=`<rect x="${edge+TW+20}" y="${AXIS-28}" width="42" height="56" rx="8" fill="url(#steelV)" stroke="#3E4954"/>`;
+  s+=`<rect x="${edge+TW+20}" y="${AXIS-28}" width="42" height="56" rx="8" fill="url(#knurl)"/>`;
+
+  // خط الاستدعاء إلى العدسة
+  const LX=150, LY=418, LR=104;
+  s+=`<path d="M ${ANVIL+objW/2} ${AXIS+34} L ${LX+70} ${LY-LR+30}" stroke="#4E5C6B" stroke-width="2" stroke-dasharray="6 5" fill="none"/>`;
+  s+=loupe(LX,LY,LR);
+
+  // التسميات
+  s+=lead(250,AXIS-30,178,86,"فكّا الأداة",true);
+  s+=lead(600,AXIS-26,600,86,"التدريج الرئيسي (أسطوانة ثابتة)",true);
+  s+=lead(edge+130,AXIS+40,Math.min(edge+170,900),300,"التدريج الكسري (أسطوانة متحرّكة)",false);
+  s+=lead(edge+TW+40,AXIS-28,Math.min(edge+TW+40,960),150,"برغي الاحتكاك",true);
+
+  $("#micro").innerHTML=s;
+}
+
+/* ==================================================================
+   عدسة قراءة التدريج
+   ================================================================== */
+function drawZoom(){
+  const rd=state.reading, P=72, EX=300, DY=150, p=parts(rd), Rv=84;
+  let s=defsBlock();
+  s+=`<text x="500" y="28" text-anchor="middle" style="direction:rtl;font-family:var(--ar);font-size:16px;font-weight:700;fill:#0F6E78">🔍 تكبير منطقة القراءة</text>`;
+  s+=`<rect x="18" y="96" width="${EX-18}" height="108" rx="10" fill="url(#steelV)" stroke="#3E4954"/>`;
+  s+=`<line x1="30" y1="${DY}" x2="${EX}" y2="${DY}" stroke="#E9930B" stroke-width="3.4"/>`;
+  const showNums = state.mode!=="challenge" || state.helpMarks;
+  for(let m=0;m<=25;m++){
+    const x=EX-(rd-m)*P;
+    if(x>=34&&x<=EX+0.6){
+      s+=`<line x1="${x}" y1="148" x2="${x}" y2="${m%5===0?116:126}" stroke="#1B2530" stroke-width="${m%5===0?3:2}"/>`;
+      if(m%5===0) s+=`<text x="${x}" y="110" text-anchor="middle" style="font-family:var(--mono);font-size:21px;font-weight:600;fill:#1B2530">${m}</text>`;
+      else if(showNums) s+=`<text x="${x}" y="112" text-anchor="middle" style="font-family:var(--mono);font-size:13px;fill:#7C8A99">${m}</text>`;
+    }
+    const xh=EX-(rd-(m+0.5))*P;
+    if(xh>=34&&xh<=EX+0.6) s+=`<line x1="${xh}" y1="152" x2="${xh}" y2="180" stroke="#1B2530" stroke-width="2"/>`;
+  }
+  s+=`<path d="M ${EX} 68 L ${EX+22} 52 L 620 52 L 620 248 L ${EX+22} 248 L ${EX} 232 Z" fill="url(#steelV)" stroke="#3E4954" stroke-width="1.6"/>`;
+  s+=`<line x1="${EX+22}" y1="52" x2="${EX+22}" y2="248" stroke="#5A6672" stroke-width="1.2"/>`;
+  for(let d=-12;d<=12;d++){
+    const n=((p.fracIdx+d)%50+50)%50, a=d*7.2*Math.PI/180, y=DY-Rv*Math.sin(a), big=n%5===0, al=d===0;
+    s+=`<line x1="${EX+26}" y1="${y}" x2="${EX+(al?72:(big?60:46))}" y2="${y}" stroke="${al?'#E9930B':'#1B2530'}" stroke-width="${al?4:(big?2.6:1.8)}"/>`;
+    if(big) s+=`<text x="${EX+80}" y="${y+8}" style="font-family:var(--mono);font-size:${al?24:21}px;font-weight:${al?700:500};fill:${al?'#8A5602':'#1B2530'}">${n}</text>`;
+  }
+  s+=`<path d="M ${EX+2} ${DY} l -14 -10 l 0 20 z" fill="#E9930B"/>`;
+  if(state.showLabels){
+    s+=`<path d="M 62 88 L 34 ${DY-4}" stroke="#B8790A" stroke-width="1.5" fill="none"/>`;
+    s+=`<text x="64" y="80" text-anchor="middle" style="direction:rtl;font-family:var(--ar);font-size:15px;font-weight:700;fill:#8A5602">خط القراءة</text>`;
+    s+=`<text x="150" y="240" text-anchor="middle" style="direction:rtl;font-family:var(--ar);font-size:14px;fill:#4A5A6B">فوق الخط: كل mm 1 &#160;·&#160; تحته: نصف ملّيمتر</text>`;
+    s+=`<text x="450" y="274" text-anchor="middle" style="direction:rtl;font-family:var(--ar);font-size:14px;fill:#4A5A6B">اضرب رقم القسم المنطبق في 0.01</text>`;
+  }
+  $("#zoom").innerHTML=s;
+}
+
+/* ==================================================================
+   قرص التدوير
+   ================================================================== */
+function drawKnob(){
+  const p=parts(state.reading), ang=p.fracIdx*7.2;
+  let s=`<defs><radialGradient id="kg" cx=".35" cy=".3"><stop offset="0" stop-color="#FDFEFF"/>
+    <stop offset=".6" stop-color="#C6D0DA"/><stop offset="1" stop-color="#7A8794"/></radialGradient></defs>`;
+  s+=`<circle cx="100" cy="100" r="82" fill="url(#kg)" stroke="#3E4954" stroke-width="2"/>`;
+  s+=`<g transform="rotate(${-ang} 100 100)">`;
+  for(let i=0;i<50;i++){
+    const a=(i*7.2-90)*Math.PI/180, big=i%5===0, r2p=big?66:73;
+    s+=`<line x1="${100+82*Math.cos(a)}" y1="${100+82*Math.sin(a)}" x2="${100+r2p*Math.cos(a)}" y2="${100+r2p*Math.sin(a)}"
+        stroke="#1B2530" stroke-width="${big?2.4:1.2}"/>`;
+    if(big){ const tx=100+56*Math.cos(a), ty=100+56*Math.sin(a);
+      s+=`<text x="${tx}" y="${ty+5}" text-anchor="middle" style="font-family:var(--mono);font-size:13px;fill:#1B2530" transform="rotate(${ang} ${tx} ${ty})">${i}</text>`; }
+  }
+  s+=`</g><circle cx="100" cy="100" r="34" fill="#16202B"/>`;
+  s+=`<text x="100" y="94" text-anchor="middle" style="font-family:var(--mono);font-size:11px;fill:#9DB0C0">قسم</text>`;
+  s+=`<text x="100" y="117" text-anchor="middle" style="font-family:var(--mono);font-size:23px;font-weight:700;fill:#E9930B">${state.showValue?p.fracIdx:"؟"}</text>`;
+  s+=`<path d="M 100 6 l -9 15 l 18 0 z" fill="#E9930B"/>`;
+  if(state.locked) s+=`<circle cx="100" cy="100" r="82" fill="#E6EAEF" fill-opacity=".8"/>
+    <g transform="translate(100,92)">
+      <path d="M -13 -6 v -10 a 13 13 0 0 1 26 0 v 10" stroke="#16202B" stroke-width="7" fill="none"/>
+      <rect x="-22" y="-6" width="44" height="33" rx="6" fill="#16202B"/>
+      <circle cx="0" cy="9" r="5" fill="#E9930B"/></g>
+    <text x="100" y="150" text-anchor="middle" style="direction:rtl;font-family:var(--ar);font-size:16px;font-weight:700;fill:#16202B">مُثبَّت</text>`;
+  $("#knobSvg").innerHTML=s;
+}
+
+/* ==================================================================
+   شريط القراءة
+   ================================================================== */
+function drawReadout(){
+  const p=parts(state.reading);
+  $("#formula").innerHTML = state.showValue ? `
+    <span class="lbl">رئيسي</span><span class="chip main">${f2(p.main)}</span>
+    <span style="font-size:22px">+</span>
+    <span class="lbl">كسري</span><span class="chip frac">${p.fracIdx} × 0.01 = ${f2(p.frac)}</span>
+    <span style="font-size:22px">=</span>`
+    : `<span class="lbl">القراءة مخفيّة — اقرأ التدريجين من العدسة ثم أدخل الإجابة</span>`;
+  const t=$("#total");
+  t.textContent = state.showValue ? f2(p.total)+" mm" : "؟؟ mm";
+  t.classList.toggle("hidden-val",!state.showValue);
+}
+
+function render(){ gid=0; drawMicro(); drawZoom(); drawKnob(); drawReadout(); if(state.mode==="challenge") syncChallengeUI(); }
+
+/* ==================================================================
+   الرسائل
+   ================================================================== */
+let toastTimer=null;
+function toast(html,kind,ms){
+  const el=$("#toast");
+  el.className="toast show "+(kind||"tip"); el.innerHTML=html;
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>el.classList.remove("show"), ms||3800);
+}
+function verdict(html,kind){
+  const v=$("#verdict"); if(!v) return;
+  v.className="verdict show "+(kind||"tip"); v.innerHTML=html;
+}
+
+/* ==================================================================
+   التفاعل
+   ================================================================== */
+let drag=null;
+const knobEl=$("#knob");
+knobEl.addEventListener("pointerdown",e=>{
+  e.preventDefault();
+  if(state.locked){ toast("المقياس مثبّت في تحدّي القراءة — اقرأ القيمة الظاهرة.","tip"); return; }
+  knobEl.setPointerCapture(e.pointerId);
+  const r=knobEl.getBoundingClientRect(), cx=r.left+r.width/2, cy=r.top+r.height/2;
+  drag={cx,cy,last:Math.atan2(e.clientY-cy,e.clientX-cx),acc:0};
+});
+knobEl.addEventListener("pointermove",e=>{
+  if(!drag) return; e.preventDefault();
+  const a=Math.atan2(e.clientY-drag.cy,e.clientX-drag.cx);
+  let d=a-drag.last; while(d>Math.PI)d-=2*Math.PI; while(d<-Math.PI)d+=2*Math.PI;
+  drag.last=a; drag.acc+=d*180/Math.PI;
+  while(Math.abs(drag.acc)>=7.2){
+    const st=drag.acc>0?7.2:-7.2; drag.acc-=st;
+    setReading(state.reading+(st>0?-0.01:0.01),"thimble");
+  }
+});
+["pointerup","pointercancel"].forEach(ev=>knobEl.addEventListener(ev,()=>drag=null));
+
+let mdrag=null;
+const microEl=$("#micro");
+microEl.addEventListener("pointerdown",e=>{ e.preventDefault(); if(state.locked) return; microEl.setPointerCapture(e.pointerId); mdrag={x:e.clientX}; });
+microEl.addEventListener("pointermove",e=>{
+  if(!mdrag) return; e.preventDefault();
+  let dx=e.clientX-mdrag.x;
+  while(Math.abs(dx)>=4){
+    const st=dx>0?4:-4; dx-=st; mdrag.x+=st;
+    setReading(state.reading+(st>0?0.01:-0.01),"thimble");
+  }
+});
+["pointerup","pointercancel"].forEach(ev=>microEl.addEventListener(ev,()=>mdrag=null));
+
+function hold(btn,fn,maxStep){
+  let t0=0,iv=null,to=null;
+  const tick=()=>{
+    const el=Date.now()-t0;
+    let st = el<900?0.01 : el<1900?0.05 : 0.25;
+    if(maxStep) st=Math.min(st,maxStep);
+    fn(st);
+  };
+  const start=e=>{ e.preventDefault(); if(state.locked){ toast("المقياس مثبّت الآن.","tip"); return; }
+    t0=Date.now(); fn(0.01); to=setTimeout(()=>{ iv=setInterval(tick,50); },360); };
+  const stop=()=>{ clearTimeout(to); clearInterval(iv); };
+  btn.addEventListener("pointerdown",start);
+  ["pointerup","pointerleave","pointercancel"].forEach(ev=>btn.addEventListener(ev,stop));
+}
+hold($("#stepOpen"), st=>setReading(state.reading+st,"thimble"));
+hold($("#stepClose"),st=>setReading(state.reading-st,"thimble"));
+hold($("#ratchet"),  st=>setReading(state.reading-st,"ratchet"), 0.05);
+$("#fast").onclick=()=>{
+  if(state.locked) return;
+  const target = state.obj ? r2(state.obj.t+0.35) : 0.4;
+  if(state.reading<=target+0.02){ toast("الفكّان قريبان من الجسم — أكمل ببرغي الاحتكاك.","tip"); return; }
+  animateTo(target);
+};
+$("#reset").onclick=()=>{ state.gripped=false; animateTo(0); };
+
+$("#btnPanel").onclick=()=>{ $("#app").classList.toggle("nopanel"); setTimeout(render,60); };
+$("#btnLabels").onclick=e=>{ state.showLabels=!state.showLabels; e.currentTarget.classList.toggle("off",!state.showLabels); render(); };
+$("#btnSound").onclick=e=>{ state.sound=!state.sound; e.currentTarget.classList.toggle("off",!state.sound); e.currentTarget.textContent=state.sound?"🔊":"🔇"; };
+$("#btnFull").onclick=()=>{ document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen(); };
+
+document.addEventListener("keydown",e=>{
+  if(document.activeElement&&document.activeElement.tagName==="INPUT") return;
+  if(state.locked) return;
+  const k=e.key;
+  if(k==="ArrowLeft"){ setReading(state.reading+0.01,"thimble"); e.preventDefault(); }
+  else if(k==="ArrowRight"){ setReading(state.reading-0.01,"thimble"); e.preventDefault(); }
+  else if(k==="ArrowUp"){ setReading(state.reading+0.5,"thimble"); e.preventDefault(); }
+  else if(k==="ArrowDown"){ setReading(state.reading-0.5,"thimble"); e.preventDefault(); }
+  else if(k===" "){ setReading(state.reading-0.01,"ratchet"); e.preventDefault(); }
+});
+function clearSel(){ const s=window.getSelection && window.getSelection(); if(s && !s.isCollapsed) s.removeAllRanges(); }
+["#knob","#micro","#zoom"].forEach(sel=>{
+  const el=$(sel); if(!el) return;
+  el.addEventListener("selectstart",e=>e.preventDefault());
+  el.addEventListener("dragstart",e=>e.preventDefault());
+  el.addEventListener("pointerdown",clearSel);
+});
+document.addEventListener("pointermove",e=>{ if(drag||mdrag) clearSel(); });
+window.addEventListener("resize",()=>render());
+
+/* ==================================================================
+   اللوحة
+   ================================================================== */
+const STEPS=[
+  {t:"ما الميكرومتر؟", d:"أداة لقياس أبعاد صغيرة جدًّا، كسُمك سلك، بدقّة أكبر بكثير من المسطرة.",
+   go:()=>{state.obj=null;state.reading=3.24;}},
+  {t:"التدريج الرئيسي (الأسطوانة الثابتة)", d:"مُثبَّت على محور الأداة: الأقسام أعلى خط القراءة كل mm 1، وأسفله كل mm 0.5.",
+   go:()=>{state.obj=null;state.reading=2.50;}},
+  {t:"التدريج الكسري (الأسطوانة المتحرّكة)", d:"فيه 50 قسمًا، والدورة الكاملة تُمثّل mm 0.50 ← القسم الواحد = 0.50 ÷ 50 = mm 0.01 وهي دقّة الأداة.",
+   go:()=>{state.obj=null;state.reading=0.17;}},
+  {t:"برغي الاحتكاك", d:"يُدار في نهاية الإغلاق فينزلق مُصدِرًا طقطقة عند ملامسة الفكّين للجسم بالضغط الصحيح، فلا نضغط عليه ولا نُخطئ القياس.",
+   go:()=>{state.obj=MAT[11];state.reading=5;}},
+  {t:"القراءة = رئيسي + كسري", d:"مثال الكتاب: رئيسي mm 2.5 + كسري 17 قسمًا = mm 0.17، فالسُمك = <b>mm 2.67</b>.",
+   go:()=>{state.obj=MAT[11];state.reading=2.67;}}
+];
+
+function panelLearn(){
+  return `<div class="card pad">
+    <div class="eyebrow">الدرس</div><h2>أداة لقياس ما لا تقيسه المسطرة</h2>
+    <p>تُعدّ المسطرة أداة قياس بسيطة، لكن هناك أدوات مُصمَّمة لإعطاء دقّة أكبر، منها <b>الميكرومتر</b> الذي يُستخدَم لقياس أبعاد صغيرة جدًّا كسُمك سلك.
+    وله تدريجان: <span class="hl-t">التدريج الرئيسي</span> المُثبّت على محوره، و<span class="hl">التدريج الكسري</span> على أسطوانة متحرّكة.</p></div>
+  <div class="card pad"><div class="eyebrow">اضغط أي خطوة لعرضها</div>
+    <ul class="steps" id="stepList">${STEPS.map((s,i)=>`<li class="step ${i===state.step?'on':''}" data-i="${i}">
+      <span class="k">${i+1}</span><span><span class="t">${s.t}</span><span class="d">${s.d}</span></span></li>`).join("")}</ul></div>
+  <div class="card pad"><div class="eyebrow">القاعدة</div>
+    <p style="text-align:center;line-height:2.1"><span class="hl-t">قراءة التدريج الرئيسي</span> + <span class="hl">قراءة التدريج الكسري</span><br>
+    <span class="num">0.50 ÷ 50 = 0.01 mm</span> ← دقّة الأداة</p></div>`;
+}
+
+function matGrid(){
+  return `<div class="mats">
+    ${MAT.map((m,i)=>`<button class="mat ${state.obj&&state.obj.n===m.n?'on':''}" data-m="${i}" title="${m.n} — ${f2(m.t)} mm">
+      <span class="sw" style="background:${m.c}"></span><b>${m.n}</b><small>${f2(m.t)}</small></button>`).join("")}
+    <button class="mat ${state.obj===null?'on':''}" data-m="-1"><span class="sw" style="background:#fff"></span><b>بدون جسم</b></button></div>`;
+}
+
+function panelFree(){
+  return `<div class="card pad"><div class="eyebrow">المختبر</div><h2>اختر جسمًا وقِسه</h2>
+    <p>ضع الجسم بين الفكّين، قرّب بسرعة، ثم <b>أكمل ببرغي الاحتكاك</b> حتى تسمع الطقطقة.</p></div>
+  <div class="card pad"><div class="eyebrow">18 مادّة</div>${matGrid()}</div>
+  <div class="card pad">
+    <label class="toggle"><input type="checkbox" id="tglVal" ${state.showValue?'checked':''}> إظهار القراءة الرقمية</label>
+    <div class="divider"></div>
+    <label class="toggle"><input type="checkbox" id="tglLab" ${state.showLabels?'checked':''}> إظهار تسميات الأجزاء</label>
+    <div class="divider"></div>
+    <p style="font-size:13px;color:#4A5A6B">المفاتيح: ← → للقسم الواحد · ↑ ↓ لنصف ملّيمتر · مسافة = برغي الاحتكاك</p></div>`;
+}
+
+function panelChallenge(){
+  const c=state.ch;
+  return `<div class="card pad"><div class="eyebrow">التحدّيات</div>
+    <div class="btnrow"><button class="btn ${c&&c.type==='read'?'primary':''}" id="chRead">تحدّي القراءة</button>
+      <button class="btn ${c&&c.type==='measure'?'primary':''}" id="chMeas">تحدّي القياس</button></div></div>
+  <div class="card pad"><div class="eyebrow">المهمّة</div>
+    <p id="chTask">اختر نوع التحدّي للبدء.</p>
+    <div class="divider" style="margin:9px 0"></div>
+    <div class="ansrow"><input class="ans" id="ansIn" inputmode="decimal" placeholder="0.00" ${c?'':'disabled'}><span class="unit">mm</span></div>
+    <div class="btnrow" style="margin-top:8px">
+      <button class="btn primary" id="chCheck" ${c?'':'disabled'}>تحقّق</button>
+      <button class="btn" id="chSol" ${c?'':'disabled'}>الحل</button>
+      <button class="btn" id="chNext" ${c?'':'disabled'}>سؤال جديد</button></div>
+    <div class="divider" style="margin:9px 0"></div>
+    <label class="toggle"><input type="checkbox" id="tglHelp" ${state.helpMarks?'checked':''}> مساعدة: ترقيم كل ملّيمتر</label></div>
+  <div class="verdict" id="verdict"></div>
+  <div class="card pad"><div class="eyebrow">النتيجة</div><div class="score">
+    <div class="sbox"><b>${state.score.ok}</b><span>صحيحة</span></div>
+    <div class="sbox"><b>${state.score.all}</b><span>محاولات</span></div>
+    <div class="sbox"><b>${state.score.streak}</b><span>متتالية</span></div>
+    <div class="sbox"><b>${state.score.best}</b><span>الأفضل</span></div></div></div>`;
+}
+
+function drawPanel(){
+  const p=$("#panel");
+  p.innerHTML = state.mode==="learn"?panelLearn() : state.mode==="free"?panelFree() : panelChallenge();
+
+  if(state.mode==="learn"){
+    p.querySelectorAll(".step").forEach(el=>el.onclick=()=>{
+      state.step=+el.dataset.i; state.locked=false; state.gripped=false;
+      STEPS[state.step].go(); drawPanel(); render();
+    });
+  }
+  if(state.mode==="free"){
+    p.querySelectorAll(".mat").forEach(el=>el.onclick=()=>{
+      const i=+el.dataset.m;
+      state.obj = i<0?null:MAT[i]; state.gripped=false;
+      const tgt = state.obj? Math.min(24, state.obj.t+2.5) : 4;
+      if(state.reading < tgt) state.reading = tgt;
+      animateTo(tgt); drawPanel(); render();
+    });
+    $("#tglVal").onchange=e=>{ state.showValue=e.target.checked; render(); };
+    $("#tglLab").onchange=e=>{ state.showLabels=e.target.checked; $("#btnLabels").classList.toggle("off",!state.showLabels); render(); };
+  }
+  if(state.mode==="challenge"){
+    $("#chRead").onclick=()=>newChallenge("read");
+    $("#chMeas").onclick=()=>newChallenge("measure");
+    $("#chNext").onclick=()=>newChallenge(state.ch?state.ch.type:"read");
+    $("#chCheck").onclick=checkAnswer;
+    $("#chSol").onclick=showSolution;
+    $("#tglHelp").onchange=e=>{ state.helpMarks=e.target.checked; drawZoom(); };
+    const inp=$("#ansIn"); if(inp) inp.onkeydown=e=>{ if(e.key==="Enter") checkAnswer(); };
+    syncChallengeUI();
+  }
+}
+
+/* ==================================================================
+   التحدّيات
+   ================================================================== */
+function newChallenge(type){
+  const t=type||"read";
+  if(t==="read"){
+    const n=5+Math.floor(Math.random()*1495);
+    state.obj=null; state.locked=true; state.showValue=false; state.gripped=false;
+    state.ch={type:"read",ans:n/100}; state.reading=n/100;
+  }else{
+    const m=MAT[Math.floor(Math.random()*MAT.length)];
+    state.obj=m; state.locked=false; state.showValue=false; state.gripped=false;
+    state.ch={type:"measure",ans:m.t,name:m.n};
+    state.reading=r2(Math.min(24,m.t+3+Math.random()*3));
+  }
+  drawPanel(); render();
+  const i=$("#ansIn"); if(i){ i.value=""; i.disabled=false; i.focus(); }
+}
+
+function syncChallengeUI(){
+  const c=state.ch, el=$("#chTask"); if(!el) return;
+  if(!c){ el.textContent="اختر نوع التحدّي للبدء."; return; }
+  if(c.type==="read"){
+    el.innerHTML=`المقياس <b>مُثبَّت</b>. اقرأ من العدسة: كم قراءة التدريج الرئيسي؟ وكم قسمًا يشير إليه التدريج الكسري؟ ثم اكتب القراءة النهائية.`;
+  }else{
+    const done = state.gripped;
+    el.innerHTML=`بين الفكّين <b>${c.name}</b>. قرّب الفكّين ثم أكمل ببرغي الاحتكاك حتى الطقطقة، واقرأ القياس.<br>`+
+      (done?`<b style="color:#1E7A4B">✔ أمسك الفكّان الجسم — اقرأ الآن.</b>`
+           :`<span style="color:#B93B31">◻ لم يُمسك الفكّان الجسم بعد.</span>`);
+  }
+}
+
+function checkAnswer(){
+  const c=state.ch; if(!c) return;
+  const v=parseFloat(($("#ansIn").value||"").replace("٫",".").replace(",",".").trim());
+  if(isNaN(v)){ verdict("اكتب قيمة رقمية بالملّيمتر، مثل <span class='num'>2.67</span>.","tip"); return; }
+  if(c.type==="measure"&&!state.gripped){
+    verdict("أغلق الفكّين على الجسم أولًا ببرغي الاحتكاك حتى تسمع الطقطقة، ثم اقرأ.","tip"); return;
+  }
+  const target=c.ans, p=parts(target);
+  state.score.all++;
+  if(Math.abs(v-target)<0.005){
+    state.score.ok++; state.score.streak++; state.score.best=Math.max(state.score.best,state.score.streak);
+    tone(880,.12,.06,"sine"); setTimeout(()=>tone(1320,.16,.06,"sine"),110);
+    state.showValue=true; state.locked=false;
+    drawPanel(); render();
+    verdict(`✔ إجابة صحيحة! <span class="num">${f2(p.main)} + ${f2(p.frac)} = ${f2(target)} mm</span>`,"ok");
+    toast("✔ أحسنت!","ok",2200);
+  }else{
+    state.score.streak=0; tone(200,.2,.07,"sawtooth");
+    drawPanel(); render();
+    const dif=Math.abs(v-target);
+    const hint = dif>=0.5 ? "راجع <b>التدريج الرئيسي</b>: هل ظهر قسم النصف ملّيمتر أسفل خط القراءة؟"
+      : dif>=0.05 ? "راجع <b>التدريج الكسري</b>: أي قسم من الـ 50 ينطبق على خط القراءة؟ اضربه في 0.01."
+      : "قريب جدًّا — الفرق قسم أو قسمان على التدريج الكسري.";
+    verdict(`✘ ليست صحيحة. ${hint}`,"no");
+  }
+}
+
+function showSolution(){
+  const c=state.ch; if(!c) return;
+  const p=parts(c.ans);
+  state.showValue=true; state.locked=false;
+  if(c.type==="measure"){ state.reading=r2(c.ans); state.gripped=true; }
+  drawPanel(); render();
+  verdict(`الحل: رئيسي <span class="num">${f2(p.main)}</span> + كسري <span class="num">${p.fracIdx} × 0.01 = ${f2(p.frac)}</span> = <b class="num">${f2(c.ans)} mm</b>`,"tip");
+}
+
+/* ==================================================================
+   التبويبات
+   ================================================================== */
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");
+  state.mode=b.dataset.mode; state.gripped=false;
+  if(state.mode!=="challenge"){ state.ch=null; state.locked=false; state.showValue=true; }
+  if(state.mode==="learn"){ state.step=0; STEPS[0].go(); }
+  if(state.mode==="free"&&!state.obj){ state.obj=MAT[11]; state.reading=5.2; }
+  drawPanel(); render();
+});
+
+STEPS[0].go();
+drawPanel();
+render();
+</script>
+</body>
+</html>
